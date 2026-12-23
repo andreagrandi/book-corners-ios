@@ -1,10 +1,192 @@
 {
-  "version": 1,
   "skills": {
+    "asc-ad-hoc-distribution": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "170c21ef8e3ce8f03b53249f41230a66d89ab2846e55942bbe7aad0bb9c99f5b",
+      "skillPath": "skills/asc-ad-hoc-distribution/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-analytics-reports": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "fdc3254e281fc00df939d0a8c9f1cdf0695d80eea32ae11f7da7e01aa99daa43",
+      "skillPath": "skills/asc-analytics-reports/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-app-create-ui": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "3eecc699f93dadb35d6e17e8b63cd81b564214f19cd0883a5ba063f53f89e369",
+      "skillPath": "skills/asc-app-create-ui/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-apple-ads": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "3c46f1e69d73e20365b9c35bed270574f36e3967b1f179808c2d21e23207c8b0",
+      "skillPath": "skills/asc-apple-ads/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-aso-audit": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "e67dac22587c924fdc0500d4d241231c814d3f1547a3f066dd67758848486be5",
+      "skillPath": "skills/asc-aso-audit/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-build-lifecycle": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "a7dbc8b5c5c751adad74e8a1b05bbe2739e37ffac9dda1ddfc40f451488f1d01",
+      "skillPath": "skills/asc-build-lifecycle/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-cli-usage": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "4b8184a6efebd992cb71d11a7b0b9dc8b556810d7d9f8cee45fda304e617ec17",
+      "skillPath": "skills/asc-cli-usage/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-crash-triage": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "1e824a08262fe4b41c4650ae2830705411a19ce4d1ade47958f1dd235e2a7d06",
+      "skillPath": "skills/asc-crash-triage/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-id-resolver": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "ff6589db1e1e5b34b9637dda0642c288182032adee6ee497a3d599976a4d13fa",
+      "skillPath": "skills/asc-id-resolver/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-in-app-events": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "8b1e072fa7c4c2564473fcf7924bc121ea6e05ca437d95d3e0ce25c3bd2e0e11",
+      "skillPath": "skills/asc-in-app-events/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-localize-metadata": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "25c65de342260a9c66c664c542ba9f80ab6a83012f4bd6435eca2771a28edaa0",
+      "skillPath": "skills/asc-localize-metadata/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-metadata-sync": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "951e45564391d66a124b4bad9539c783d278f0ef34ee3afaf9699c4429c6b6b7",
+      "skillPath": "skills/asc-metadata-sync/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-notarization": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "0ad1a1ecb46df0ca7d721529b8bde7136e062a48fe9a4181408965e75a81877e",
+      "skillPath": "skills/asc-notarization/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-ppp-pricing": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "89914a503a82db6afa859b5372697b39f35bfc2b139e3dce3d55a40fcbb501e7",
+      "skillPath": "skills/asc-ppp-pricing/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-release-flow": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "0ba70fe7e588de5b79db2904a8fda45e8fe874fd5088b97a06663649962a5cfd",
+      "skillPath": "skills/asc-release-flow/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-revenuecat-catalog-sync": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "6f5dac425fcedbcb571677efc1ef98c37feda29a4e998dd0fe069f91722fd946",
+      "skillPath": "skills/asc-revenuecat-catalog-sync/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-screenshot-resize": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "8999ab2ba22cb4f60bd0a2715843253619a8cfed60cb0454e2f445ce156ed859",
+      "skillPath": "skills/asc-screenshot-resize/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-shots-pipeline": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "8303d9df9f478dfcd01818ba5eaa9a6dda27aabe3d0acffdcb9957805d18f260",
+      "skillPath": "skills/asc-shots-pipeline/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-signing-setup": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "25909ee1c54df8cdb71d29c93046c612693bca0d7fa932cdd792caed1a3d6838",
+      "skillPath": "skills/asc-signing-setup/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-submission-health": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "509b2a96ab5053c91afdf4f62aeb2e312a557d656273bce2ea653791b4121cf0",
+      "skillPath": "skills/asc-submission-health/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-subscription-localization": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "4e44d1a582989cea807799b048c570101f41684439315c27333eb51042bfc324",
+      "skillPath": "skills/asc-subscription-localization/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-testflight-orchestration": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "0af47f5cffae181d183a1559fe6e4fac3a3149d2d75f1f68cc31e2fc6161866c",
+      "skillPath": "skills/asc-testflight-orchestration/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-wall-submit": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "bdb00bb159e368b77f0f973d7db09f5a99349ed9ef4525002a2fd831f3464562",
+      "skillPath": "skills/asc-wall-submit/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-whats-new-writer": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "3f7fa46f78a0de07332c2b807f324b7cdf1c53c06f0413e80a5831d72b7d0e30",
+      "skillPath": "skills/asc-whats-new-writer/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-workflow": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "e0f1e0b7accb1c5363e747a7fc53642652417a64e9aad06c87b69cebbcdf262d",
+      "skillPath": "skills/asc-workflow/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
+    "asc-xcode-build": {
+      "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+      "computedHash": "1b858d927f993389f016be75e701f6531388cc75e986c6d94ad76d14a6cfdf3f",
+      "skillPath": "skills/asc-xcode-build/SKILL.md",
+      "source": "rorkai/app-store-connect-cli-skills",
+      "sourceType": "github"
+    },
     "swiftui-expert-skill": {
+      "computedHash": "cf86565e26cc3e71b5e7304f1e860e2066677c5f1c56e32291931230a252396b",
       "source": "avdlee/swiftui-agent-skill",
-      "sourceType": "github",
-      "computedHash": "f8f1a9994e0c22bd01e37369f192651819fce9a80ee21b4faff43b6710191943"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
